@@ -6,7 +6,11 @@ function App() {
 
   return (
     <>
-   <h1></h1>
+        <main className="font-sans">
+     <h1 className="flex items-center text-[50rem] ">HI</h1>
+        </main>
+
+
     </>
   )
 }
