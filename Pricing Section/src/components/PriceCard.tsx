@@ -17,6 +17,7 @@ return (
 <>
     <Button
         ArrayButtons={ArrayButtons}
+        ThemeComponent={ThemeComponent}
     />
 
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto px-4 mt-10">
@@ -46,7 +47,8 @@ return (
                     </ul>
                 </div>
 
-                <button className="font-semibold text-black cursor-pointer text-left flex justify-center">
+                <button className={`font-semibold cursor-pointer text-left flex justify-center
+                ${ThemeComponent === 'light' ? 'text-black' : 'text-white'}`}>
                     Get Started <span className="font-semibold pl-2">→</span>
                 </button>
             </article>

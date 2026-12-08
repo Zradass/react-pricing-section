@@ -6,14 +6,15 @@ import PriceCard from "./components/PriceCard.tsx";
 
 type Theme = 'light' | 'dark';
 
-const ThemeComponent: Theme = 'dark';
+const ThemeComponent: Theme = 'light';
 
 function App() {
 
 
   return (
     <>
-        <main className="font-sans">
+        <main className={`font-sans
+        ${ThemeComponent === 'light' ? 'bg-white' : 'bg-black'}`}>
 
             <section className="flex pt-10 flex-col items-center justify-center text-center gap-3">
      <h1
