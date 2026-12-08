@@ -4,10 +4,9 @@ import {ArrayButtons} from "./data/plans.ts";
 import {defaultPlans} from "./data/plans.ts";
 import PriceCard from "./components/PriceCard.tsx";
 
+type Theme = 'light' | 'dark';
 
-
-
-
+const ThemeComponent: Theme = 'dark';
 
 function App() {
 
@@ -17,8 +16,10 @@ function App() {
         <main className="font-sans">
 
             <section className="flex pt-10 flex-col items-center justify-center text-center gap-3">
-     <h1 className="text-4xl font-medium">Simple Pricing</h1>
-            <p>Choose the best plan for your needs</p>
+     <h1
+         className={`text-4xl font-medium
+         ${ThemeComponent === 'light' ? 'text-black' : 'text-white'}`}>Simple Pricing</h1>
+            <p className={`${ThemeComponent === 'light' ? 'text-black' : 'text-white'}`}>Choose the best plan for your needs</p>
             </section>
 
 
@@ -26,6 +27,7 @@ function App() {
         <PriceCard
             ArrayButtons={ArrayButtons}
             defaultPlans={defaultPlans}
+            ThemeComponent={ThemeComponent}
         />
 
         </main>

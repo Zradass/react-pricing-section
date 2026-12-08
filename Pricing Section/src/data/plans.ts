@@ -1,5 +1,6 @@
 export type BillingCycle = 'monthly' | 'yearly';
 
+
 export type ArrayButtonsType = {
     text: string,
     label: string,
