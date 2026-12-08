@@ -6,7 +6,7 @@ import PriceCard from "./components/PriceCard.tsx";
 
 type Theme = 'light' | 'dark';
 
-const ThemeComponent: Theme = 'light';
+const ThemeComponent: Theme = 'dark';
 
 function App() {
 
