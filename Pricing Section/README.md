@@ -1,35 +1,28 @@
-# React + TypeScript + Vite
+# Pricing Section Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A clean, modern, and responsive pricing cards component built with **React**, **TypeScript**, and **Tailwind CSS**. Features interactive billing period toggles (Monthly / Yearly) and built-in support for Light and Dark themes.
 
-Currently, two official plugins are available:
+![Light Theme Preview](./src/screenshots/light-theme.png)
+![Dark Theme Preview](./src/screenshots/dark-theme.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Light & Dark Themes:** Easily switch between `'light'` and `'dark'` color modes.
+- **Billing Toggle:** Interactive Monthly / Yearly billing switcher with discount badge (`Yearly save 35%`).
+- **Centralized Data:** All pricing plans, prices, descriptions, and features are stored in a single TypeScript file for effortless editing.
+- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile viewports.
+- **Type-Safe:** Built with TypeScript for reliable props and data structures.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 🛠 Tech Stack
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Vite](https://vitejs.dev/)
 
-## Expanding the Oxlint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/your-username/pricing-section-package.git](https://github.com/your-username/pricing-section-package.git)
+   cd pricing-section-package
