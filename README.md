@@ -2,8 +2,8 @@
 
 A clean, modern, and responsive pricing cards component built with **React**, **TypeScript**, and **Tailwind CSS**. Features interactive billing period toggles (Monthly / Yearly) and built-in support for Light and Dark themes.
 
-![Light Theme Preview](./src/screenshots/dark-theme.png)
-![Dark Theme Preview](./src/screenshots/dark-theme.png)
+Light Theme <img src="Pricing Section/src/screenshots/light-theme.png" ></img>
+Dark Theme <img src="Pricing Section/src/screenshots/dark-theme.png" ></img>
 
 ## ✨ Features
 
