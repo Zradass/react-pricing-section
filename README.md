@@ -44,3 +44,6 @@ type Theme = 'light' | 'dark';
 const ThemeComponent: Theme = 'light';
 ```
 Change `light` to `dark` in ThemeComponent to switch the color mode across the component.
+
+## 🗂️ Pricing Data
+All plan data (titles, prices, billing periods, descriptions, and features) is centralized in `Pricing Section/src/data/plans.ts`. Edit that file to customize or add pricing plans without changing the UI components.
