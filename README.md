@@ -27,7 +27,7 @@ A clean, modern, and responsive pricing cards component built with **React**, **
 1. Clone the repository:
 
    ```bash
-   git clone [https://github.com/Zradass/react-pricing-section.git](https://github.com/Zradass/react-pricing-section.git)
+   git clone https://github.com/Zradass/react-pricing-section.git
    cd react-pricing-section
    ```
 2. Install dependencies and start the dev server: 
