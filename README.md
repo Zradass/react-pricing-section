@@ -3,8 +3,8 @@
 A clean, modern, and responsive pricing cards component built with **React**, **TypeScript**, and **Tailwind CSS**. Features interactive billing period toggles (Monthly / Yearly) and built-in support for Light and Dark themes.
 
 <div align="center">
-<img src="Pricing%20Section/src/screenshots/dark-theme.png" width="49%" alt="Dark theme pricing section" />
-<img src="Pricing%20Section/src/screenshots/light-theme.png" width="49%" alt="Light theme pricing section" />
+  <img src="Pricing%20Section/src/screenshots/dark-theme.png" width="49%" alt="Dark theme pricing section" />
+  <img src="Pricing%20Section/src/screenshots/light-theme.png" width="49%" alt="Light theme pricing section" />
 </div>
 
 ## ✨ Features
@@ -22,11 +22,25 @@ A clean, modern, and responsive pricing cards component built with **React**, **
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Vite](https://vitejs.dev/)
 
+## 🚀 Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone [https://github.com/Zradass/react-pricing-section.git](https://github.com/Zradass/react-pricing-section.git)
+   cd react-pricing-section
+   ```
+2. Install dependencies and start the dev server: 
+   ```bash
+   npm install
+   npm run dev
+   ```
+
 ## 🎨 Theme Management
 
 In `App.tsx` (lines 7–9), the theme is typed with `Theme` and controlled via `ThemeComponent`:
-
-```tsx
+```typescript
 type Theme = 'light' | 'dark';
-
 const ThemeComponent: Theme = 'light';
+```
+Change `light` to `dark` in ThemeComponent to switch the color mode across the component.
